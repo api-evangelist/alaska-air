@@ -91,12 +91,13 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Alaska Air Agentic Access](https://apis.io/agentic-access/alaska-air/alaska-air-agentic-access/)
+- [Alaska Airlines Agentic Access](https://apis.io/agentic-access/alaska-air/alaska-air-agentic-access/)
 
-#### JSON Schema (22)
+#### JSON Schema (36)
 
 The data models the API reads and writes.
 
+- [AirportList](https://apis.io/schemas/alaska-air/alaska-air-airport-list/)
 - [Dimensions](https://apis.io/schemas/alaska-air/alaska-air-cargo-dimensions/)
 - [RateRequest](https://apis.io/schemas/alaska-air/alaska-air-cargo-rate-request/)
 - [RateResponse](https://apis.io/schemas/alaska-air/alaska-air-cargo-rate-response/)
@@ -105,47 +106,50 @@ The data models the API reads and writes.
 - [ShipmentRequest](https://apis.io/schemas/alaska-air/alaska-air-cargo-shipment-request/)
 - [ShipmentTracking](https://apis.io/schemas/alaska-air/alaska-air-cargo-shipment-tracking/)
 - [TrackingEvent](https://apis.io/schemas/alaska-air/alaska-air-cargo-tracking-event/)
+- [FlightList](https://apis.io/schemas/alaska-air/alaska-air-flight-list/)
 - [AirportInfo](https://apis.io/schemas/alaska-air/alaska-air-flight-schedules-airport-info/)
 - [AirportList](https://apis.io/schemas/alaska-air/alaska-air-flight-schedules-airport-list/)
 - [Schedule](https://apis.io/schemas/alaska-air/alaska-air-flight-schedules-schedule/)
 - [ScheduleResponse](https://apis.io/schemas/alaska-air/alaska-air-flight-schedules-schedule-response/)
+- [FlightStatus](https://apis.io/schemas/alaska-air/alaska-air-flight-status/)
 - [Aircraft](https://apis.io/schemas/alaska-air/alaska-air-flight-status-aircraft/)
 - [Airport](https://apis.io/schemas/alaska-air/alaska-air-flight-status-airport/)
 - [FlightList](https://apis.io/schemas/alaska-air/alaska-air-flight-status-flight-list/)
 - [FlightStatus](https://apis.io/schemas/alaska-air/alaska-air-flight-status-flight-status/)
 - [FlightSummary](https://apis.io/schemas/alaska-air/alaska-air-flight-status-flight-summary/)
+- [Member](https://apis.io/schemas/alaska-air/alaska-air-member/)
 - [Member](https://apis.io/schemas/alaska-air/alaska-air-mileage-plan-member/)
 - [PartnerMilesRequest](https://apis.io/schemas/alaska-air/alaska-air-mileage-plan-partner-miles-request/)
 - [PartnerMilesResponse](https://apis.io/schemas/alaska-air/alaska-air-mileage-plan-partner-miles-response/)
 - [Transaction](https://apis.io/schemas/alaska-air/alaska-air-mileage-plan-transaction/)
-- [TransactionList](https://apis.io/schemas/alaska-air/alaska-air-mileage-plan-transaction-list/)
+- …and 11 more published on APIs.io
 
 #### JSON Structure (22)
 
 Data models expressed in JSON Structure.
 
-- [Alaska Air Cargo Dimensions Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-dimensions-structure/)
-- [Alaska Air Cargo Rate Request Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-rate-request-structure/)
-- [Alaska Air Cargo Rate Response Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-rate-response-structure/)
-- [Alaska Air Cargo Shipment List Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-shipment-list-structure/)
-- [Alaska Air Cargo Shipment Request Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-shipment-request-structure/)
-- [Alaska Air Cargo Shipment Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-shipment-structure/)
-- [Alaska Air Cargo Shipment Tracking Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-shipment-tracking-structure/)
-- [Alaska Air Cargo Tracking Event Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-tracking-event-structure/)
-- [Alaska Air Flight Schedules Airport Info Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-schedules-airport-info-structure/)
-- [Alaska Air Flight Schedules Airport List Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-schedules-airport-list-structure/)
-- [Alaska Air Flight Schedules Schedule Response Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-schedules-schedule-response-structure/)
-- [Alaska Air Flight Schedules Schedule Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-schedules-schedule-structure/)
-- [Alaska Air Flight Status Aircraft Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-aircraft-structure/)
-- [Alaska Air Flight Status Airport Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-airport-structure/)
-- [Alaska Air Flight Status Flight List Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-flight-list-structure/)
-- [Alaska Air Flight Status Flight Status Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-flight-status-structure/)
-- [Alaska Air Flight Status Flight Summary Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-flight-summary-structure/)
-- [Alaska Air Mileage Plan Member Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-member-structure/)
-- [Alaska Air Mileage Plan Partner Miles Request Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-partner-miles-request-structure/)
-- [Alaska Air Mileage Plan Partner Miles Response Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-partner-miles-response-structure/)
-- [Alaska Air Mileage Plan Transaction List Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-transaction-list-structure/)
-- [Alaska Air Mileage Plan Transaction Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-transaction-structure/)
+- [Alaska Airlines Cargo Dimensions Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-dimensions-structure/)
+- [Alaska Airlines Cargo Rate Request Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-rate-request-structure/)
+- [Alaska Airlines Cargo Rate Response Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-rate-response-structure/)
+- [Alaska Airlines Cargo Shipment List Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-shipment-list-structure/)
+- [Alaska Airlines Cargo Shipment Request Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-shipment-request-structure/)
+- [Alaska Airlines Cargo Shipment Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-shipment-structure/)
+- [Alaska Airlines Cargo Shipment Tracking Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-shipment-tracking-structure/)
+- [Alaska Airlines Cargo Tracking Event Structure](https://apis.io/json-structure/alaska-air/alaska-air-cargo-tracking-event-structure/)
+- [Alaska Airlines Flight Schedules Airport Info Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-schedules-airport-info-structure/)
+- [Alaska Airlines Flight Schedules Airport List Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-schedules-airport-list-structure/)
+- [Alaska Airlines Flight Schedules Schedule Response Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-schedules-schedule-response-structure/)
+- [Alaska Airlines Flight Schedules Schedule Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-schedules-schedule-structure/)
+- [Alaska Airlines Flight Status Aircraft Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-aircraft-structure/)
+- [Alaska Airlines Flight Status Airport Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-airport-structure/)
+- [Alaska Airlines Flight Status Flight List Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-flight-list-structure/)
+- [Alaska Airlines Flight Status Flight Status Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-flight-status-structure/)
+- [Alaska Airlines Flight Status Flight Summary Structure](https://apis.io/json-structure/alaska-air/alaska-air-flight-status-flight-summary-structure/)
+- [Alaska Airlines Mileage Plan Member Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-member-structure/)
+- [Alaska Airlines Mileage Plan Partner Miles Request Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-partner-miles-request-structure/)
+- [Alaska Airlines Mileage Plan Partner Miles Response Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-partner-miles-response-structure/)
+- [Alaska Airlines Mileage Plan Transaction List Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-transaction-list-structure/)
+- [Alaska Airlines Mileage Plan Transaction Structure](https://apis.io/json-structure/alaska-air/alaska-air-mileage-plan-transaction-structure/)
 
 #### JSON-LD (1)
 
@@ -163,28 +167,28 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Alaska Air Cargo Dimensions Example](https://apis.io/examples/alaska-air/alaska-air-cargo-dimensions-example/)
-- [Alaska Air Cargo Rate Request Example](https://apis.io/examples/alaska-air/alaska-air-cargo-rate-request-example/)
-- [Alaska Air Cargo Rate Response Example](https://apis.io/examples/alaska-air/alaska-air-cargo-rate-response-example/)
-- [Alaska Air Cargo Shipment Example](https://apis.io/examples/alaska-air/alaska-air-cargo-shipment-example/)
-- [Alaska Air Cargo Shipment List Example](https://apis.io/examples/alaska-air/alaska-air-cargo-shipment-list-example/)
-- [Alaska Air Cargo Shipment Request Example](https://apis.io/examples/alaska-air/alaska-air-cargo-shipment-request-example/)
-- [Alaska Air Cargo Shipment Tracking Example](https://apis.io/examples/alaska-air/alaska-air-cargo-shipment-tracking-example/)
-- [Alaska Air Cargo Tracking Event Example](https://apis.io/examples/alaska-air/alaska-air-cargo-tracking-event-example/)
-- [Alaska Air Flight Schedules Airport Info Example](https://apis.io/examples/alaska-air/alaska-air-flight-schedules-airport-info-example/)
-- [Alaska Air Flight Schedules Airport List Example](https://apis.io/examples/alaska-air/alaska-air-flight-schedules-airport-list-example/)
-- [Alaska Air Flight Schedules Schedule Example](https://apis.io/examples/alaska-air/alaska-air-flight-schedules-schedule-example/)
-- [Alaska Air Flight Schedules Schedule Response Example](https://apis.io/examples/alaska-air/alaska-air-flight-schedules-schedule-response-example/)
-- [Alaska Air Flight Status Aircraft Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-aircraft-example/)
-- [Alaska Air Flight Status Airport Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-airport-example/)
-- [Alaska Air Flight Status Flight List Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-flight-list-example/)
-- [Alaska Air Flight Status Flight Status Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-flight-status-example/)
-- [Alaska Air Flight Status Flight Summary Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-flight-summary-example/)
-- [Alaska Air Mileage Plan Member Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-member-example/)
-- [Alaska Air Mileage Plan Partner Miles Request Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-partner-miles-request-example/)
-- [Alaska Air Mileage Plan Partner Miles Response Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-partner-miles-response-example/)
-- [Alaska Air Mileage Plan Transaction Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-transaction-example/)
-- [Alaska Air Mileage Plan Transaction List Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-transaction-list-example/)
+- [Alaska Airlines Cargo Dimensions Example](https://apis.io/examples/alaska-air/alaska-air-cargo-dimensions-example/)
+- [Alaska Airlines Cargo Rate Request Example](https://apis.io/examples/alaska-air/alaska-air-cargo-rate-request-example/)
+- [Alaska Airlines Cargo Rate Response Example](https://apis.io/examples/alaska-air/alaska-air-cargo-rate-response-example/)
+- [Alaska Airlines Cargo Shipment Example](https://apis.io/examples/alaska-air/alaska-air-cargo-shipment-example/)
+- [Alaska Airlines Cargo Shipment List Example](https://apis.io/examples/alaska-air/alaska-air-cargo-shipment-list-example/)
+- [Alaska Airlines Cargo Shipment Request Example](https://apis.io/examples/alaska-air/alaska-air-cargo-shipment-request-example/)
+- [Alaska Airlines Cargo Shipment Tracking Example](https://apis.io/examples/alaska-air/alaska-air-cargo-shipment-tracking-example/)
+- [Alaska Airlines Cargo Tracking Event Example](https://apis.io/examples/alaska-air/alaska-air-cargo-tracking-event-example/)
+- [Alaska Airlines Flight Schedules Airport Info Example](https://apis.io/examples/alaska-air/alaska-air-flight-schedules-airport-info-example/)
+- [Alaska Airlines Flight Schedules Airport List Example](https://apis.io/examples/alaska-air/alaska-air-flight-schedules-airport-list-example/)
+- [Alaska Airlines Flight Schedules Schedule Example](https://apis.io/examples/alaska-air/alaska-air-flight-schedules-schedule-example/)
+- [Alaska Airlines Flight Schedules Schedule Response Example](https://apis.io/examples/alaska-air/alaska-air-flight-schedules-schedule-response-example/)
+- [Alaska Airlines Flight Status Aircraft Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-aircraft-example/)
+- [Alaska Airlines Flight Status Airport Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-airport-example/)
+- [Alaska Airlines Flight Status Flight List Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-flight-list-example/)
+- [Alaska Airlines Flight Status Flight Status Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-flight-status-example/)
+- [Alaska Airlines Flight Status Flight Summary Example](https://apis.io/examples/alaska-air/alaska-air-flight-status-flight-summary-example/)
+- [Alaska Airlines Mileage Plan Member Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-member-example/)
+- [Alaska Airlines Mileage Plan Partner Miles Request Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-partner-miles-request-example/)
+- [Alaska Airlines Mileage Plan Partner Miles Response Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-partner-miles-response-example/)
+- [Alaska Airlines Mileage Plan Transaction Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-transaction-example/)
+- [Alaska Airlines Mileage Plan Transaction List Example](https://apis.io/examples/alaska-air/alaska-air-mileage-plan-transaction-list-example/)
 
 #### Collections (8)
 
@@ -199,43 +203,44 @@ Postman and Open Collection request collections.
 - [Alaska Air Cargo Airports Shipments API](https://apis.io/collections/alaska-air/open-alaska-air-shipments-api/)
 - [Alaska Air Cargo Airports Transactions API](https://apis.io/collections/alaska-air/open-alaska-air-transactions-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Alaska Airlines — jsonschema rules](https://apis.io/rules/alaska-air/alaska-air-jsonschema-spectral-rules/)
+- [Alaska Airlines API Rules](https://apis.io/rules/alaska-air/alaska-air-rules/)
 - [Alaska Airlines API Rules](https://apis.io/rules/alaska-air/alaska-air-spectral-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Alaska Air Authentication](https://apis.io/security/alaska-air/alaska-air-authentication/)
-- [Alaska Air Domain Security](https://apis.io/security/alaska-air/alaska-air-domain-security/)
+- [Alaska Airlines Authentication](https://apis.io/security/alaska-air/alaska-air-authentication/)
+- [Alaska Airlines Domain Security](https://apis.io/security/alaska-air/alaska-air-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Alaska Air Scopes](https://apis.io/scopes/alaska-air/alaska-air-scopes/)
+- [Alaska Airlines Scopes](https://apis.io/scopes/alaska-air/alaska-air-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Alaska Air Plans Pricing](https://apis.io/plans/alaska-air/alaska-air-plans-pricing/)
+- [Alaska Airlines Plans Pricing](https://apis.io/plans/alaska-air/alaska-air-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Alaska Air Rate Limits](https://apis.io/rate-limits/alaska-air/alaska-air-rate-limits/)
+- [Alaska Airlines Rate Limits](https://apis.io/rate-limits/alaska-air/alaska-air-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Alaska Air Finops](https://apis.io/finops/alaska-air/alaska-air-finops/)
+- [Alaska Airlines Finops](https://apis.io/finops/alaska-air/alaska-air-finops/)
 
 ## Where to find this API
 
@@ -243,13 +248,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.alaskaair.com)
 - [Documentation](https://www.alaskacargo.com/)
+- [Sign up](https://news.alaskaair.com/signup/)
 - [Support](https://www.alaskaair.com/content/about-us/investor-relations)
 - [Blog](https://www.alaskaair.com/content/about-us/news-and-events)
+- [Terms of service](https://www.alaskaair.com/content/easybiz/help/terms)
+- [Privacy policy](https://www.alaskaair.com/content/legal/privacy-policy)
 - [GitHub](https://github.com/AlaskaAirlines)
 
 ## API Evangelist rating
 
-**Kin Score 26.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.6** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -260,7 +268,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 38.1 |
 | Access clarity | 5.3 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 24.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -283,6 +291,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
 
